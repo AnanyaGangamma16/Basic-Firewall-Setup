@@ -1,0 +1,40 @@
+1) Resetting ufw to defaults...
+Backing up 'user.rules' to '/etc/ufw/user.rules.20251004_232529'
+Backing up 'before.rules' to '/etc/ufw/before.rules.20251004_232529'
+Backing up 'after.rules' to '/etc/ufw/after.rules.20251004_232529'
+Backing up 'user6.rules' to '/etc/ufw/user6.rules.20251004_232529'
+Backing up 'before6.rules' to '/etc/ufw/before6.rules.20251004_232529'
+Backing up 'after6.rules' to '/etc/ufw/after6.rules.20251004_232529'
+
+2) Setting default policies: deny incoming, allow outgoing...
+Default incoming policy changed to 'deny'
+(be sure to update your rules accordingly)
+Default outgoing policy changed to 'allow'
+(be sure to update your rules accordingly)
+3) Allowing loopback (localhost) - automatic in ufw but kept for clarity...
+4) Allowing SSH (port 22) - CHANGE if you use different SSH port
+Rules updated
+Rules updated (v6)
+5) Allowing HTTP (80) and HTTPS (443)
+Rules updated
+Rules updated (v6)
+Rules updated
+Rules updated (v6)
+6) Enabling ufw...
+Firewall is active and enabled on system startup
+7) Saving ufw status to firewall_rules.txt
+Setup complete. Current status:
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    Anywhere                  
+80/tcp                     ALLOW IN    Anywhere                  
+443/tcp                    ALLOW IN    Anywhere                  
+22/tcp (v6)                ALLOW IN    Anywhere (v6)             
+80/tcp (v6)                ALLOW IN    Anywhere (v6)             
+443/tcp (v6)               ALLOW IN    Anywhere (v6)             
+
